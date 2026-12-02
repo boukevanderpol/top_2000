@@ -1,5 +1,5 @@
 # ===============================================================
-# Project ziekteverzuim rijksoverheid
+# 
 # 
 # algemene functies
 # 
